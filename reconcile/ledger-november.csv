@@ -1,0 +1,30 @@
+Date,Reference,Description,Amount,Currency
+2026-11-01,Rent November,"Studio rent",-1850.00,EUR
+2026-11-02,INV-2271,"Website retainer, Kestrel Foods",2400.00,EUR
+2026-11-02,BILL-0431,"Figma seats",-135.00,EUR
+2026-11-03,INV-2273,"Brand workshop, Alder & Co",1850.00,EUR
+2026-11-03,BILL-0433,"Office cleaning",-220.00,EUR
+2026-11-04,INV-2274,"Packaging design, Hopfen Brauerei",3150.00,EUR
+2026-11-04,po_1Q8xLm,"Stripe payout",2353.40,EUR
+2026-11-05,INV-2276,"Photo shoot, Vela Shoes",980.00,EUR
+2026-11-06,BILL-0436,"Adobe licences",-89.97,EUR
+2026-11-06,INV-2277,"Illustrations, Lumen Verlag",1275.50,EUR
+2026-11-09,INV-2280,"Website retainer, Ostwind Bikes",2400.00,EUR
+2026-11-09,BILL-0440,"Freelance copywriter",-760.00,EUR
+2026-11-10,INV-2282,"Signage, Café Lindgren",615.00,EUR
+2026-11-10,INV-2284,"Event posters, Kino Zeit",640.00,EUR
+2026-11-11,BILL-0442,"Print run, 500 catalogues",-1340.00,EUR
+2026-11-12,INV-2285,"Social templates, Mira Skincare",720.00,EUR
+2026-11-12,INV-2291,"Campaign visuals, Baltic Tea",1480.00,EUR
+2026-11-12,POS-1112,"Workshop ticket, card",99.00,EUR
+2026-11-13,INV-2286,"Logo refresh, Tidewater Labs",2100.00,EUR
+2026-11-16,BILL-0447,"Hosting, December",-48.00,EUR
+2026-11-17,INV-2288,"Motion graphics, Ferro Cycling",1690.00,EUR
+2026-11-18,INV-2289,"Pitch deck, Northbeam",850.00,EUR
+2026-11-19,BILL-0450,"Stock photos",-59.00,EUR
+2026-11-20,INV-2293,"Menu design, Osteria Blu",430.00,EUR
+2026-11-23,INV-2295,"Website retainer, Kestrel Foods",2400.00,EUR
+2026-11-24,BILL-0453,"Accountant, Q3",-480.00,EUR
+2026-11-25,INV-2297,"Annual report layout, Fjord Energy",4200.00,EUR
+2026-11-27,INV-2299,"Brochure, Alder & Co",1125.00,EUR
+2026-11-28,BILL-0457,"Courier",-37.80,EUR

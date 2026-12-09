@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sample statement for the Milyo free tier. Made-up data. -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.02">
+  <BkToCstmrStmt>
+    <GrpHdr><MsgId>SAMPLE-2026-11</MsgId><CreDtTm>2026-12-01T06:00:00</CreDtTm></GrpHdr>
+    <Stmt>
+      <Id>SAMPLE-2026-11-1</Id>
+      <Ntry>
+        <NtryRef>1</NtryRef>
+        <Amt Ccy="EUR">1850.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-01</Dt></BookgDt>
+        <ValDt><Dt>2026-11-01</Dt></ValDt>
+        <AcctSvcrRef>2026113000001</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Cdtr><Nm>HAUSVERWALTUNG BERG</Nm></Cdtr></RltdPties>
+          <RmtInf><Ustrd>DAUERAUFTRAG MIETE NOV</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>2</NtryRef>
+        <Amt Ccy="EUR">2400.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-02</Dt></BookgDt>
+        <ValDt><Dt>2026-11-02</Dt></ValDt>
+        <AcctSvcrRef>2026113000002</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>KESTREL FOODS GMBH</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2271</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>3</NtryRef>
+        <Amt Ccy="EUR">135.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-02</Dt></BookgDt>
+        <ValDt><Dt>2026-11-02</Dt></ValDt>
+        <AcctSvcrRef>2026113000003</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Cdtr><Nm>FIGMA INC</Nm></Cdtr></RltdPties>
+          <RmtInf><Ustrd>BILL-0431</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>4</NtryRef>
+        <Amt Ccy="EUR">1850.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-03</Dt></BookgDt>
+        <ValDt><Dt>2026-11-03</Dt></ValDt>
+        <AcctSvcrRef>2026113000004</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>ALDER UND CO KG</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2273</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>5</NtryRef>
+        <Amt Ccy="EUR">220.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-03</Dt></BookgDt>
+        <ValDt><Dt>2026-11-03</Dt></ValDt>
+        <AcctSvcrRef>2026113000005</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Cdtr><Nm>SAUBER GMBH</Nm></Cdtr></RltdPties>
+          <RmtInf><Ustrd>BILL-0433</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>6</NtryRef>
+        <Amt Ccy="EUR">3150.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-04</Dt></BookgDt>
+        <ValDt><Dt>2026-11-04</Dt></ValDt>
+        <AcctSvcrRef>2026113000006</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>HOPFEN BRAUEREI</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2274</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>7</NtryRef>
+        <Amt Ccy="EUR">980.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-05</Dt></BookgDt>
+        <ValDt><Dt>2026-11-05</Dt></ValDt>
+        <AcctSvcrRef>2026113000007</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>VELA SHOES BV</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2276</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>8</NtryRef>
+        <Amt Ccy="EUR">2353.40</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-05</Dt></BookgDt>
+        <ValDt><Dt>2026-11-05</Dt></ValDt>
+        <AcctSvcrRef>2026113000008</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>STRIPE PAYMENTS UK LTD</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>STRIPE PAYMENTS UK</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>9</NtryRef>
+        <Amt Ccy="EUR">89.97</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-06</Dt></BookgDt>
+        <ValDt><Dt>2026-11-06</Dt></ValDt>
+        <AcctSvcrRef>2026113000009</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Cdtr><Nm>ADOBE IRELAND</Nm></Cdtr></RltdPties>
+          <RmtInf><Ustrd>BILL-0436</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>10</NtryRef>
+        <Amt Ccy="EUR">1275.50</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-06</Dt></BookgDt>
+        <ValDt><Dt>2026-11-06</Dt></ValDt>
+        <AcctSvcrRef>2026113000010</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>LUMEN VERLAG</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2277</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>11</NtryRef>
+        <Amt Ccy="EUR">2400.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-09</Dt></BookgDt>
+        <ValDt><Dt>2026-11-09</Dt></ValDt>
+        <AcctSvcrRef>2026113000011</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>OSTWIND BIKES GMBH</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2280</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>12</NtryRef>
+        <Amt Ccy="EUR">760.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-09</Dt></BookgDt>
+        <ValDt><Dt>2026-11-09</Dt></ValDt>
+        <AcctSvcrRef>2026113000012</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Cdtr><Nm>M. WEBER</Nm></Cdtr></RltdPties>
+          <RmtInf><Ustrd>BILL-0440</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>13</NtryRef>
+        <Amt Ccy="EUR">615.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-10</Dt></BookgDt>
+        <ValDt><Dt>2026-11-10</Dt></ValDt>
+        <AcctSvcrRef>2026113000013</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>CAFE LINDGREN</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2282</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>14</NtryRef>
+        <Amt Ccy="EUR">1340.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-11</Dt></BookgDt>
+        <ValDt><Dt>2026-11-11</Dt></ValDt>
+        <AcctSvcrRef>2026113000014</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Cdtr><Nm>DRUCKEREI HANSEN</Nm></Cdtr></RltdPties>
+          <RmtInf><Ustrd>BILL-0442</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>15</NtryRef>
+        <Amt Ccy="EUR">720.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-12</Dt></BookgDt>
+        <ValDt><Dt>2026-11-12</Dt></ValDt>
+        <AcctSvcrRef>2026113000015</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>MIRA SKINCARE</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2285</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>16</NtryRef>
+        <Amt Ccy="EUR">1475.50</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-12</Dt></BookgDt>
+        <ValDt><Dt>2026-11-12</Dt></ValDt>
+        <AcctSvcrRef>2026113000016</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>BALTIC TEA OU</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2291</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>17</NtryRef>
+        <Amt Ccy="EUR">99.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-12</Dt></BookgDt>
+        <ValDt><Dt>2026-11-12</Dt></ValDt>
+        <AcctSvcrRef>2026113000017</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>SUMUP PAYMENTS</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>SUMUP 4471</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>18</NtryRef>
+        <Amt Ccy="EUR">2100.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-13</Dt></BookgDt>
+        <ValDt><Dt>2026-11-13</Dt></ValDt>
+        <AcctSvcrRef>2026113000018</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>TIDEWATER LABS LTD</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2286</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>19</NtryRef>
+        <Amt Ccy="EUR">99.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-13</Dt></BookgDt>
+        <ValDt><Dt>2026-11-13</Dt></ValDt>
+        <AcctSvcrRef>2026113000019</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>SUMUP PAYMENTS</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>SUMUP 4472</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>20</NtryRef>
+        <Amt Ccy="EUR">48.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-16</Dt></BookgDt>
+        <ValDt><Dt>2026-11-16</Dt></ValDt>
+        <AcctSvcrRef>2026113000020</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Cdtr><Nm>HETZNER ONLINE</Nm></Cdtr></RltdPties>
+          <RmtInf><Ustrd>BILL-0447</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>21</NtryRef>
+        <Amt Ccy="EUR">1690.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-17</Dt></BookgDt>
+        <ValDt><Dt>2026-11-17</Dt></ValDt>
+        <AcctSvcrRef>2026113000021</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>FERRO CYCLING</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2288</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>22</NtryRef>
+        <Amt Ccy="EUR">640.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-17</Dt></BookgDt>
+        <ValDt><Dt>2026-11-17</Dt></ValDt>
+        <AcctSvcrRef>2026113000022</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>KINO ZEIT EV</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2284</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>23</NtryRef>
+        <Amt Ccy="EUR">850.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-18</Dt></BookgDt>
+        <ValDt><Dt>2026-11-18</Dt></ValDt>
+        <AcctSvcrRef>2026113000023</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>NORTHBEAM AB</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2289</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>24</NtryRef>
+        <Amt Ccy="EUR">59.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-19</Dt></BookgDt>
+        <ValDt><Dt>2026-11-19</Dt></ValDt>
+        <AcctSvcrRef>2026113000024</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Cdtr><Nm>UNSPLASH PLUS</Nm></Cdtr></RltdPties>
+          <RmtInf><Ustrd>BILL-0450</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>25</NtryRef>
+        <Amt Ccy="EUR">430.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-20</Dt></BookgDt>
+        <ValDt><Dt>2026-11-20</Dt></ValDt>
+        <AcctSvcrRef>2026113000025</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>OSTERIA BLU</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2293</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>26</NtryRef>
+        <Amt Ccy="EUR">2400.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-23</Dt></BookgDt>
+        <ValDt><Dt>2026-11-23</Dt></ValDt>
+        <AcctSvcrRef>2026113000026</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>KESTREL FOODS GMBH</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2295</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>27</NtryRef>
+        <Amt Ccy="EUR">480.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-24</Dt></BookgDt>
+        <ValDt><Dt>2026-11-24</Dt></ValDt>
+        <AcctSvcrRef>2026113000027</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Cdtr><Nm>STEUERBERATUNG KLEIN</Nm></Cdtr></RltdPties>
+          <RmtInf><Ustrd>BILL-0453</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>28</NtryRef>
+        <Amt Ccy="EUR">4200.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-25</Dt></BookgDt>
+        <ValDt><Dt>2026-11-25</Dt></ValDt>
+        <AcctSvcrRef>2026113000028</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>FJORD ENERGY ASA</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2297</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>29</NtryRef>
+        <Amt Ccy="EUR">12.50</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-30</Dt></BookgDt>
+        <ValDt><Dt>2026-11-30</Dt></ValDt>
+        <AcctSvcrRef>2026113000029</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties></RltdPties>
+          <RmtInf><Ustrd>KONTOFUEHRUNG NOV</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>30</NtryRef>
+        <Amt Ccy="EUR">3.17</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-11-30</Dt></BookgDt>
+        <ValDt><Dt>2026-11-30</Dt></ValDt>
+        <AcctSvcrRef>2026113000030</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties></RltdPties>
+          <RmtInf><Ustrd>HABENZINSEN</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>31</NtryRef>
+        <Amt Ccy="EUR">560.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>PDNG</Sts>
+        <BookgDt><Dt>2026-11-30</Dt></BookgDt>
+        <ValDt><Dt>2026-11-30</Dt></ValDt>
+        <AcctSvcrRef>2026113000031</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <RltdPties><Dbtr><Nm>MIRA SKINCARE</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>INV-2298</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>
